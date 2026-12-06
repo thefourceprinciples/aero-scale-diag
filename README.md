@@ -1,10 +1,14 @@
 # aero-scale-diag
- 
+
+## Live Demo & What This Does
+
+* **Live Browser Diagnostic:** [https://thefourceprinciples.github.io/aero-scale-diag/]
+* **What It Does:** A lightweight Python and browser diagnostic tool that analyzes 2D CFD velocity fields (`.csv`) using dyadic scale-redistribution norms to detect flow separation, buffet onset, and mesh aliasing earlier than conventional surface-load sensors ($C_L, C_D, C_f$).
+
 ![2D Navier-Stokes Wake Transition](ns_wake_validation.png)
 
-[![Open In Colab](https://google.com)](https://google.com)
-
 **Dyadic scale-redistribution diagnostics for detecting flow separation, buffet onset, and numerical aliasing in CFD velocity fields.**
+
 
 ## Overview
 ![NACA 0012 Alpha Sweep Benchmark](naca0012_benchmark.png)
