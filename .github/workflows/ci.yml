@@ -18,7 +18,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt pytest
-      - name: Run synthetic benchmark & pytest suite
-        run: |
-          python aero_scale_diag.py
-          pytest -v
+         - name: Run synthetic benchmark & pytest suite
+     run: |
+       python aero_scale_diag.py
+       python -m pytest -v
