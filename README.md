@@ -1,5 +1,7 @@
 # aero-scale-diag
 
+[![DOI](https://zenodo.org/badge/github/1472387696.svg)](https://doi.org/10.5281/zenodo.25141218)
+
 ## Live Demo & What This Does
 
 * **Live Browser Diagnostic:** [https://thefourceprinciples.github.io/aero-scale-diag/]
@@ -52,7 +54,8 @@ python aero_scale_diag.py
 ### 3. Analyze an SU2 / CFD Volume Export (`.csv`)
 Export your 2D slice velocity field with columns `x, y, u, v` (normalized or dimensional with `--uinf` and `--re`):
 ```bash
-python aero_scale_diag.py --csv flow_aoa12.csv --re 3000000 --uinf 51.0 --window bl
+python aero_scale_diag.py --csv flow_aoa12.csv --re 3000000 --uinf 51.0 --window bl --grid-check
+python -m pytest -v
 ```
 
 ---
